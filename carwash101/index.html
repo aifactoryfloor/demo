@@ -2,13 +2,14 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Cache-Control" content="no-cache">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CarWash101 — ручная мойка на Гончарном, 7А · Екатеринбург</title>
 <meta name="description" content="Ручная мойка, химчистка, детейлинг и шиномонтаж. Екатеринбург, Гончарный переулок, 7А. Запись онлайн.">
 <meta name="robots" content="noindex">
 <meta property="og:title" content="CarWash101 — ручная мойка на Гончарном, 7А">
 <meta property="og:image" content="img/hero_end.jpg">
-<link rel="preload" href="veo/hero_play.mp4" as="video" type="video/mp4">
+<link rel="preload" href="veo/hero_play.mp4?v=3" as="video" type="video/mp4">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23000'/%3E%3Cpath d='M16 6c4 6 7 9.5 7 13a7 7 0 0 1-14 0c0-3.5 3-7 7-13z' fill='%2345C8FF'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -167,7 +168,7 @@ footer .demo{margin-top:12px;padding:16px;border-radius:12px;background:var(--s1
 <main id="main">
 <div class="hero" id="top">
   <div class="stage">
-    <video id="vid" src="veo/hero_play.mp4" poster="img/hero_start.jpg" muted autoplay playsinline preload="auto" aria-label="Грязная машина: пена, мойка и чистый результат"></video>
+    <video id="vid" src="veo/hero_play.mp4?v=3" poster="img/hero_start.jpg" muted autoplay loop playsinline preload="auto" aria-label="Грязная машина: пена, мойка и чистый результат"></video>
     <div class="shade"></div>
     <div class="badge" id="badge">Было · <b>соль и реагенты</b></div>
     <button class="replay" id="replay" type="button" aria-label="Показать ещё раз">↻ Ещё раз</button>
@@ -297,9 +298,10 @@ function stage() {
   badge.innerHTML = t < 1.2 ? 'Было · <b>соль и реагенты</b>' : t < 7.7 ? '<b>Моем</b> · пена и ручная мойка' : '<b>Стало</b> · 40 минут';
 }
 vid.addEventListener('timeupdate', stage);
-vid.addEventListener('ended', () => { replay.classList.add('show'); stage(); });
-replay.onclick = () => { replay.classList.remove('show'); vid.currentTime = 0; vid.play(); };
-vid.play().catch(() => { replay.classList.add('show'); replay.textContent = '▶ Смотреть'; });
+replay.remove();
+vid.play().catch(() => {});
+// если браузер не запустил сам — запускаем при первом касании/движении
+['pointerdown','touchstart','scroll','mousemove'].forEach(e => addEventListener(e, () => { if (vid.paused) vid.play().catch(() => {}); }, {once: true, passive: true}));
 if (reduce) { vid.removeAttribute('autoplay'); vid.pause(); vid.currentTime = 9.9; }
 
 // nav hides on scroll down, shows on scroll up
