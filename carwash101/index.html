@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CarWash101 — ручная мойка на Гончарном, 7А · Екатеринбург</title>
+<meta name="description" content="Ручная мойка, химчистка, детейлинг и шиномонтаж. Екатеринбург, Гончарный переулок, 7А. Запись онлайн.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="CarWash101 — ручная мойка на Гончарном, 7А">
+<meta property="og:image" content="img/hero_end.jpg">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23000'/%3E%3Cpath d='M16 6c4 6 7 9.5 7 13a7 7 0 0 1-14 0c0-3.5 3-7 7-13z' fill='%2345C8FF'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--s1:#181818;--s2:#1F1F1F;--s3:#272727;--line:#313131;--tx:#fff;--mu:#9B9B9B;--ac:#45C8FF;--ok:#3DDC84;--curve:cubic-bezier(0.22,1,0.36,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:Manrope,system-ui,sans-serif;font-size:16px;line-height:24px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;z-index:99;background:#fff;color:#000;padding:8px 12px;border-radius:8px}
+h1,h2,h3{text-wrap:balance;font-weight:700}
+p{text-wrap:pretty}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:12px;font-weight:600;font-size:16px;background:var(--ac);color:#000;transition:transform .3s var(--curve),opacity .3s var(--curve)}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.98)}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--ac);outline-offset:4px}
+.btn.ghost{background:transparent;color:#fff;border:1px solid var(--line)}
+nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:50;display:flex;gap:24px;align-items:center;padding:8px 8px 8px 24px;border-radius:999px;background:rgba(24,24,24,.92);transition:transform .5s var(--curve),opacity .5s var(--curve);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.08);font-size:14px;line-height:20px;white-space:nowrap}
+nav .logo{font-weight:700}nav .links{display:flex;gap:16px;color:var(--mu)}nav .links a:hover{color:#fff}
+nav .btn{padding:8px 16px;font-size:14px;border-radius:999px}
+@media(max-width:760px){nav .links{display:none}}
+
+/* HERO: scroll scrub */
+.hero{position:relative;height:280vh}
+.stage{position:sticky;top:0;height:100vh;overflow:hidden}
+.stage img,.stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stage #clean{opacity:0}
+.stage .shade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.9) 0%,rgba(0,0,0,.6) 35%,rgba(0,0,0,0) 65%)}
+.hero-copy{position:absolute;left:0;right:0;bottom:12vh;padding:0 24px;max-width:1120px;margin:0 auto}
+.hero-copy h1{font-size:60px;line-height:1;max-width:680px;color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.6)}
+.hero-copy p{margin-top:16px;max-width:680px;font-size:20px;line-height:28px;color:#fff;text-shadow:0 1px 12px rgba(0,0,0,.8)}
+.hero-copy .row{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap}
+.meter{position:absolute;right:24px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;font-size:12px;line-height:16px;color:var(--mu)}
+.meter .bar{width:4px;height:160px;border-radius:4px;background:#313131;overflow:hidden}
+.meter .fill{width:100%;height:0;background:var(--ac)}
+.badge{position:absolute;top:96px;left:24px;padding:8px 12px;border-radius:999px;background:rgba(0,0,0,.55);font-size:14px;line-height:20px;backdrop-filter:blur(8px)}
+.badge b{color:var(--ac)}
+@media(max-width:760px){.hero-copy h1{font-size:36px;line-height:40px}.hero-copy p{font-size:16px;line-height:24px}.meter{display:none}}
+
+section{padding:96px 0;scroll-margin-top:96px}
+.kicker{color:var(--ac);font-size:14px;line-height:20px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.h2{font-size:48px;line-height:1;margin-top:12px;max-width:680px}
+.lead{color:var(--mu);font-size:18px;line-height:28px;margin-top:16px;max-width:680px}
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .7s var(--curve),transform .7s var(--curve)}
+.reveal.on{opacity:1;transform:none}
+@media(max-width:760px){.h2{font-size:30px;line-height:36px}section{padding:64px 0}}
+
+/* prices */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.card{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:24px;transition:transform .5s var(--curve),border-color .3s var(--curve)}
+.card:hover{transform:translateY(-4px);border-color:#555}
+.card .pr{font-size:36px;line-height:40px;font-weight:700;margin-top:12px}
+.card .pr small{font-size:16px;color:var(--mu);font-weight:500}
+.card ul{list-style:none;margin-top:16px;color:#c8c8c8;font-size:16px;line-height:24px}
+.card li{padding:4px 0}
+.card li::before{content:"✓ ";color:var(--ac)}
+
+/* showcase blocks */
+.show{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.show.rev .txt{order:2}
+@media(max-width:900px){.show{grid-template-columns:1fr}.show.rev .txt{order:0}}
+.pill{display:inline-block;margin-top:24px;padding:8px 12px;border-radius:999px;background:var(--s2);border:1px solid var(--line);font-size:14px;line-height:20px}
+.pill b{color:var(--ac)}
+
+/* phone mock */
+.phone{width:340px;max-width:100%;margin:0 auto;border-radius:40px;background:#0b0b0b;border:8px solid #272727;padding:16px 12px;box-shadow:0 40px 80px rgba(0,0,0,.6);min-height:600px;position:relative;overflow:hidden}
+.notch{width:96px;height:24px;border-radius:12px;background:#272727;margin:-8px auto 12px}
+
+/* Yandex Maps card */
+.ym{background:#fff;color:#111;border-radius:16px;overflow:hidden;font-size:14px;line-height:20px}
+.ym .ph{display:grid;grid-template-columns:2fr 1fr;gap:2px;height:150px}
+.ym .ph div{background-size:cover;background-position:center}
+.ym .ph .r{display:grid;grid-template-rows:1fr 1fr;gap:2px}
+.ym .bd{padding:12px}
+.ym .nm{font-size:18px;line-height:28px;font-weight:700}
+.ym .rt{display:flex;align-items:center;gap:8px;margin-top:4px}
+.ym .st{color:#fc0;letter-spacing:2px}
+.ym .tag{color:#666;font-size:12px;line-height:16px}
+.ym .acts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.ym .acts span{background:#f2f2f2;border-radius:8px;padding:8px 4px;text-align:center;font-size:12px;line-height:16px;font-weight:600}
+.ym .acts span.pri{background:#fc3f1d;color:#fff}
+.ym .svc{margin-top:12px;border-top:1px solid #eee;padding-top:8px}
+.ym .svc div{display:flex;justify-content:space-between;padding:4px 0}
+.ym .open{color:#1a9c3e;font-weight:600}
+.ym .rev{margin-top:8px;background:#f7f7f7;border-radius:8px;padding:8px;font-size:12px;line-height:16px}
+.ym .rev .ans{margin-top:4px;padding-left:8px;border-left:2px solid #fc3f1d;color:#444}
+.ym .item{opacity:0;transform:translateY(16px);transition:opacity .6s var(--curve),transform .6s var(--curve)}
+.on .ym .item{opacity:1;transform:none}
+.before-after{display:flex;gap:8px;margin-bottom:12px;font-size:12px;line-height:16px}
+.before-after span{padding:4px 8px;border-radius:999px;background:#313131;color:#ddd;cursor:pointer;transition:background .3s var(--curve)}
+.before-after span.act{background:var(--ac);color:#000}
+
+/* Telegram chat */
+.tg{background:#0e1621;border-radius:20px;height:520px;display:flex;flex-direction:column;overflow:hidden;font-size:14px;line-height:20px}
+.tg .hd{display:flex;align-items:center;gap:12px;padding:12px;background:#17212b}
+.tg .av{width:36px;height:36px;border-radius:50%;background:var(--ac);display:grid;place-items:center;color:#000;font-weight:700}
+.tg .hd small{display:block;color:#7f91a4;font-size:12px;line-height:16px}
+.tg .body{flex:1;padding:12px;display:flex;flex-direction:column;gap:8px;overflow:hidden;justify-content:flex-end}
+.msg{max-width:92%;padding:8px 12px;border-radius:12px;opacity:0;transform:translateY(16px);transition:opacity .5s var(--curve),transform .5s var(--curve)}
+.msg.in{background:#182533;align-self:flex-start;width:92%;overflow:hidden}
+.msg.out{background:#2b5278;align-self:flex-end}
+.msg.show{opacity:1;transform:none}
+.kb{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:8px;width:100%}
+.kb span{background:rgba(255,255,255,.1);border-radius:8px;padding:4px;text-align:center;font-size:12px;line-height:16px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.kb span.hit{background:var(--ac);color:#000}
+.owner{margin-top:16px;background:var(--s1);border:1px solid var(--line);border-radius:12px;padding:12px;font-size:14px;line-height:20px;display:flex;gap:12px;align-items:flex-start;opacity:0;transform:translateY(16px);transition:opacity .6s var(--curve),transform .6s var(--curve)}
+.owner.show{opacity:1;transform:none}
+.owner .ic{width:32px;height:32px;border-radius:8px;background:var(--ok);color:#000;display:grid;place-items:center;font-weight:700;flex:none}
+
+/* Yandex search + Direct */
+.ys{background:#fff;color:#111;border-radius:16px;padding:16px;font-size:14px;line-height:20px;box-shadow:0 40px 80px rgba(0,0,0,.6)}
+.ys .q{display:flex;align-items:center;gap:8px;border:2px solid #fc3f1d;border-radius:12px;padding:8px 12px;font-size:16px;line-height:24px}
+.ys .q .caret{display:inline-block;width:2px;height:20px;background:#111;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.ys .res{margin-top:12px;display:flex;flex-direction:column;gap:12px}
+.ys .ad{border-radius:12px;padding:12px;background:#fff8e6;border:1px solid #ffd97a;opacity:0;transform:translateY(-16px) scale(.98);transition:opacity .7s var(--curve),transform .7s var(--curve)}
+.ys .ad.show{opacity:1;transform:none}
+.ys .ad .lbl{font-size:12px;line-height:16px;color:#888}
+.ys .ad .t{color:#1a0dab;font-size:18px;line-height:28px;font-weight:600}
+.ys .ad .u{color:#1a7f37;font-size:12px;line-height:16px}
+.ys .ad .sl{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.ys .ad .sl span{background:#fff;border:1px solid #eee;border-radius:8px;padding:4px 8px;font-size:12px;line-height:16px;color:#1a0dab}
+.ys .org{padding:8px 0;border-top:1px solid #eee;color:#555}
+.ys .org b{color:#1a0dab;font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
+.stats div{background:var(--s1);border:1px solid var(--line);border-radius:12px;padding:16px}
+.stats b{display:block;font-size:30px;line-height:36px}
+.stats small{color:var(--mu);font-size:12px;line-height:16px}
+
+/* tagline */
+.tagline{font-size:60px;line-height:1;font-weight:700;max-width:900px}
+.tagline span{color:rgba(255,255,255,.28);transition:color .6s var(--curve)}
+.tagline span.lit{color:#fff}
+@media(max-width:760px){.tagline{font-size:36px;line-height:40px}}
+
+/* contacts */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+@media(max-width:900px){.contact{grid-template-columns:1fr}}
+.contact .card p{color:var(--mu);margin-top:8px}
+footer{border-top:1px solid var(--line);padding:32px 0 64px;color:var(--mu);font-size:16px;line-height:24px}
+footer .demo{margin-top:12px;padding:16px;border-radius:12px;background:var(--s1);border:1px solid var(--line);color:#ddd}
+@media (prefers-reduced-motion:reduce){*{transition:opacity .3s!important;animation:none!important}.reveal{transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">К содержимому</a>
+<nav aria-label="Главное меню">
+  <span class="logo">CarWash<span style="color:var(--ac)">101</span></span>
+  <span class="links"><a href="#prices">Цены</a><a href="#maps">Карты</a><a href="#bot">Запись</a><a href="#contacts">Контакты</a></span>
+  <a class="btn" href="#bot">Записаться</a>
+</nav>
+
+<main id="main">
+<div class="hero" id="top">
+  <div class="stage">
+    <img id="dirty" src="img/hero_start.jpg" alt="Грязная после зимней дороги машина в боксе мойки">
+    <video id="vid" muted playsinline preload="auto" style="display:none;opacity:0"></video>
+    <img id="clean" src="img/hero_end.jpg" alt="Та же машина после ручной мойки, чистая и блестящая">
+    <div class="shade" id="shade"></div>
+    <div class="badge" id="badge">Было · прокрутите вниз — <b>помоем</b></div>
+    <div class="hero-copy">
+      <h1>Соль и реагенты смоем за 40 минут</h1>
+      <p>Ручная мойка, химчистка салона и шиномонтаж на Гончарном, 7А. Без очереди по записи.</p>
+      <div class="row"><a class="btn" href="#bot">Записаться в Telegram</a><a class="btn ghost" href="#prices">Цены</a></div>
+    </div>
+    <div class="meter" aria-hidden="true"><span>грязно</span><div class="bar"><div class="fill" id="fill"></div></div><span>чисто</span></div>
+  </div>
+</div>
+
+<section id="prices"><div class="wrap">
+  <div class="reveal"><div class="kicker">Цены</div><h2 class="h2">Понятные цены без доплат на месте</h2></div>
+  <div class="grid">
+    <div class="card reveal"><h3>Экспресс</h3><div class="pr">300 ₽ <small>легковая</small></div><ul><li>Мойка с пеной</li><li>Без сушки</li><li>15 минут</li></ul></div>
+    <div class="card reveal" style="border-color:var(--ac)"><h3>Ручная мойка</h3><div class="pr">600 ₽ <small>с сушкой</small></div><ul><li>Кузов и пороги</li><li>Сушка и чернение шин</li><li>Без сушки — 500 ₽</li></ul></div>
+    <div class="card reveal"><h3>Химчистка и детейлинг</h3><div class="pr">по запросу</div><ul><li>Химчистка салона</li><li>Предпродажная подготовка</li><li>Шиномонтаж</li></ul></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <p class="tagline" id="tagline">Чистая машина зимой — это не роскошь. Это кузов, который не съест соль.</p>
+</div></section>
+
+<section style="padding-bottom:0"><div class="wrap reveal"><div class="kicker">Для владельца CarWash101</div><h2 class="h2">Что ещё сделаем, чтобы звонили чаще</h2><p class="lead">Каждый пункт можно заказать отдельно. Ниже — как это будет выглядеть у вас.</p></div></section>
+<section id="maps"><div class="wrap show">
+  <div class="txt reveal">
+    <div class="kicker">Яндекс Карты и 2ГИС</div>
+    <h2 class="h2">Карточка, по которой звонят</h2>
+    <p class="lead">Большинство клиентов мойки находят её на картах в двух минутах от дома. Заполним карточку: фото, цены, время работы, кнопка записи и ответы на каждый отзыв.</p>
+    <span class="pill">Оформление карточек — <b>2 000 ₽</b></span>
+  </div>
+  <div class="reveal" id="ymWrap">
+    <div class="phone"><div class="notch"></div>
+      <div class="before-after"><span id="bA">Сейчас</span><span id="bB" class="act">После нас</span></div>
+      <div class="ym" id="ym">
+        <div class="ph item"><div style="background-image:url(img/hero_end.jpg)"></div><div class="r"><div style="background-image:url(img/foam.jpg)"></div><div style="background-image:url(img/hero_start.jpg)"></div></div></div>
+        <div class="bd">
+          <div class="nm item">CarWash101</div>
+          <div class="tag item">Автомойка · Шиномонтаж · Детейлинг</div>
+          <div class="rt item"><b id="rating">4,9</b><span class="st">★★★★★</span><span class="tag" id="revs">21 отзыв</span></div>
+          <div class="tag item"><span class="open">Открыто</span> · Гончарный пер., 7А</div>
+          <div class="acts item"><span class="pri">Записаться</span><span>Позвонить</span><span>Маршрут</span></div>
+          <div class="svc item" id="svc"><div><span>Ручная мойка с сушкой</span><b>600 ₽</b></div><div><span>Экспресс с пеной</span><b>300 ₽</b></div><div><span>Химчистка салона</span><b>по запросу</b></div></div>
+          <div class="rev item" id="rev">«Отмыли всю соль с порогов, даже арки». <div class="ans">CarWash101: Спасибо! Ждём после следующей метели 🙂</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="bot"><div class="wrap show rev">
+  <div class="txt reveal">
+    <div class="kicker">Telegram-бот</div>
+    <h2 class="h2">Запись без звонков, пока вы моете машины</h2>
+    <p class="lead">Клиент выбирает услугу и время за 20 секунд. Вам сразу приходит уведомление, а клиенту за час до визита — напоминание.</p>
+    <span class="pill">Бот для записи — <b>5 000 ₽</b></span>
+    <div class="owner" id="owner"><div class="ic">✓</div><div><b>Новая запись</b><br>Ручная мойка · сегодня 18:30 · Toyota Camry · +7 9•• •••‑••‑12</div></div>
+  </div>
+  <div class="reveal">
+    <div class="phone"><div class="notch"></div>
+      <div class="tg">
+        <div class="hd"><div class="av">101</div><div><b>CarWash101 · запись</b><small>бот</small></div></div>
+        <div class="body" id="chat">
+          <div class="msg out">/start</div>
+          <div class="msg in">Здравствуйте! Что моем?<div class="kb"><span>Экспресс</span><span class="hit">Ручная</span><span>Химчистка</span><span>Шины</span></div></div>
+          <div class="msg out">Ручная, 600&nbsp;₽</div>
+          <div class="msg in">Свободно сегодня:<div class="kb"><span>17:00</span><span class="hit">18:30</span><span>19:15</span><span>20:00</span></div></div>
+          <div class="msg out">18:30</div>
+          <div class="msg in">Готово ✅ Ждём вас в 18:30, Гончарный пер., 7А. Напомню за час.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="direct"><div class="wrap show">
+  <div class="txt reveal">
+    <div class="kicker">Яндекс Директ</div>
+    <h2 class="h2">Первым в поиске у тех, кто рядом</h2>
+    <p class="lead">Показываем объявление только жителям ближайших районов и только когда ищут мойку. Вы платите за переход, а не за показы.</p>
+    <span class="pill">Настройка рекламы — <b>5 000 ₽</b>, бюджет ваш</span>
+    <div class="stats"><div><b data-n="3">0</b><small>км радиус показа</small></div><div><b data-n="12">0</b><small>ключевых запросов</small></div><div><b data-n="7">0</b><small>дней до первых звонков</small></div></div>
+  </div>
+  <div class="reveal" id="ysWrap">
+    <div class="ys">
+      <div class="q"><span id="qtext"></span><span class="caret"></span></div>
+      <div class="res">
+        <div class="ad" id="ad">
+          <div class="lbl">Реклама</div>
+          <div class="t">Ручная мойка на Гончарном — от 300 ₽</div>
+          <div class="u">carwash101.ru › запись</div>
+          <div style="margin-top:4px;color:#333">Смоем соль и реагенты за 40 минут. Без очереди по записи в Telegram.</div>
+          <div class="sl"><span>Цены</span><span>Химчистка</span><span>Записаться</span></div>
+        </div>
+        <div class="org"><b>Автомойка «Пример»</b> · 1,8 км · 3,9 ★</div>
+        <div class="org"><b>Мойка самообслуживания</b> · 2,4 км · 4,1 ★</div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="contacts"><div class="wrap">
+  <div class="reveal"><div class="kicker">Контакты</div><h2 class="h2">Гончарный переулок, 7А</h2></div>
+  <div class="contact">
+    <div class="card reveal"><h3>Позвонить</h3><p style="font-size:30px;line-height:36px;color:#fff;font-weight:700;margin-top:12px"><a href="tel:+79536098383">+7 953 609‑83‑83</a></p><p>Екатеринбург, Гончарный пер., 7А</p><p style="margin-top:16px"><a class="btn ghost" href="https://yandex.ru/maps/org/carwash101/172860785783/" target="_blank" rel="noopener">Маршрут в Яндекс Картах</a></p></div>
+    <div class="card reveal"><h3>Записаться</h3><p>Через Telegram-бота — 20 секунд, без звонка.</p><p style="margin-top:16px"><a class="btn" href="#bot">Открыть запись</a></p></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  © CarWash101, Екатеринбург
+  <div class="demo">Это демонстрационный макет, подготовленный инициативно для CarWash101. Фото иллюстративные, перед запуском заменим их вашими. Сайт с анимацией — 15 000 ₽, карточки — 2 000 ₽, бот — 5 000 ₽, Директ — 5 000 ₽. Можно заказать по одному пункту. Александр, 81gleb18@gmail.com</div>
+</div></footer>
+
+<script>
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+// reveals
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), {threshold: .2});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+// hero scrub: video if present, else crossfade
+const hero = document.querySelector('.hero'), clean = document.getElementById('clean'), fill = document.getElementById('fill'), shade = document.getElementById('shade'), vid = document.getElementById('vid');
+let useVid = false;
+vid.addEventListener('loadedmetadata', () => { vid.style.display = 'block'; useVid = true; tick(); });
+vid.src = 'veo/hero_scrub.mp4';
+let ticking = false;
+function tick() {
+  const r = hero.getBoundingClientRect(), max = hero.offsetHeight - innerHeight;
+  const p = Math.min(1, Math.max(0, -r.top / max));
+  fill.style.height = (p * 100) + '%';
+  if (useVid && vid.duration) {
+    const v = Math.min(1, Math.max(0, (p - .18) / .67));
+    vid.style.opacity = Math.min(1, Math.max(0, (p - .1) / .08));
+    vid.currentTime = v * (vid.duration - 0.05);
+    clean.style.opacity = p > .8 ? Math.min(1, (p - .8) / .12) : 0;
+  }
+  else clean.style.opacity = p;
+  document.getElementById('badge').innerHTML = p > .86 ? '<b>Стало</b> · 40 минут' : p > .14 ? '<b>Моем</b> · пена, ручная мойка' : 'Было · прокрутите вниз — <b>помоем</b>';
+  ticking = false;
+}
+addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(tick); } }, {passive: true});
+// nav hides on scroll down, shows on scroll up
+const nav = document.querySelector('nav'); let lastY = scrollY;
+addEventListener('scroll', () => { const y = scrollY; nav.style.transform = (y > lastY && y > 200) ? 'translate(-50%,-120px)' : 'translateX(-50%)'; lastY = y; }, {passive: true});
+tick();
+
+// tagline words
+const tl = document.getElementById('tagline');
+tl.innerHTML = tl.textContent.split(' ').map(w => '<span>' + w + '</span>').join(' ');
+const words = [...tl.children];
+let tlt = false;
+addEventListener('scroll', () => { if (tlt) return; tlt = true; requestAnimationFrame(() => {
+  const line = innerHeight * 0.7; words.forEach(w => w.classList.toggle('lit', w.getBoundingClientRect().top < line)); tlt = false; }); }, {passive: true});
+
+// maps card: before/after toggle
+const ym = document.getElementById('ym'), bA = document.getElementById('bA'), bB = document.getElementById('bB');
+function setYm(after) {
+  bA.classList.toggle('act', !after); bB.classList.toggle('act', after);
+  ym.querySelector('.ph').style.opacity = after ? 1 : 0.08;
+  ['svc', 'rev'].forEach(id => document.getElementById(id).style.display = after ? 'block' : 'none');
+  ym.querySelector('.acts .pri').style.display = after ? 'block' : 'none';
+  ym.querySelector('.acts').style.gridTemplateColumns = after ? 'repeat(3,1fr)' : 'repeat(2,1fr)';
+  document.getElementById('rating').textContent = after ? '4,9' : '4,3';
+  document.getElementById('revs').textContent = after ? '21 отзыв · на все ответили' : '21 отзыв · без ответов';
+}
+bA.onclick = () => setYm(false); bB.onclick = () => setYm(true);
+const ymObs = new IntersectionObserver(es => { if (es[0].isIntersecting) { setYm(false); setTimeout(() => setYm(true), 1400); ymObs.disconnect(); } }, {threshold: .4});
+ymObs.observe(document.getElementById('ymWrap'));
+
+// telegram chat sequence
+const msgs = [...document.querySelectorAll('#chat .msg')], owner = document.getElementById('owner');
+const chObs = new IntersectionObserver(es => { if (!es[0].isIntersecting) return; chObs.disconnect();
+  msgs.forEach((m, i) => setTimeout(() => m.classList.add('show'), reduce ? 0 : 500 + i * 900));
+  setTimeout(() => owner.classList.add('show'), reduce ? 0 : 500 + msgs.length * 900 + 300);
+}, {threshold: .4});
+chObs.observe(document.getElementById('chat'));
+
+// search typing + ad + counters
+const q = 'автомойка рядом гончарный', qt = document.getElementById('qtext'), ad = document.getElementById('ad');
+const ysObs = new IntersectionObserver(es => { if (!es[0].isIntersecting) return; ysObs.disconnect();
+  let i = 0; const t = setInterval(() => { qt.textContent = q.slice(0, ++i); if (i >= q.length) { clearInterval(t); setTimeout(() => ad.classList.add('show'), 400); } }, reduce ? 0 : 60);
+  document.querySelectorAll('.stats b').forEach(b => { const n = +b.dataset.n; let k = 0; const s = setInterval(() => { b.textContent = ++k; if (k >= n) clearInterval(s); }, 80); });
+}, {threshold: .4});
+ysObs.observe(document.getElementById('ysWrap'));
+</script>
+</body>
+</html>
